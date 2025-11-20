@@ -1,0 +1,7 @@
+{
+  "name": "महास्कील -  सेवा साथी ",
+  "description": "A mobile-first web app to facilitate patient referrals from junior doctors to large hospitals, manage billing, and streamline the admission process with live patient tracking.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
